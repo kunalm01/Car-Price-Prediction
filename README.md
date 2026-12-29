@@ -9,7 +9,7 @@
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     D["<b>Data</b><br/>4,340 used-car<br/>listings"] --> P["<b>Prepare</b><br/>year to age<br/>car name dropped<br/>words to 0 / 1"]
     P --> M["<b>Model</b><br/>7 compared<br/>80% to learn<br/>20% to test"]
     M --> R["<b>Result</b><br/>Extra Trees<br/>R² 0.72"]
