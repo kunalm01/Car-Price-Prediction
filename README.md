@@ -34,7 +34,7 @@ An R² of 0.72 means the model accounts for about 72% of the price differences b
 
 **What moves the price.** Gearbox and age are the strongest single factors.
 
-<img src="docs/correlation.png" width="620" alt="Correlation table: selling price against manual gearbox -0.53 and age -0.41, weaker for everything else">
+<img src="docs/correlation.png" width="830" alt="Correlation table: selling price against manual gearbox -0.53 and age -0.41, weaker for everything else">
 
 ## The design decision
 
